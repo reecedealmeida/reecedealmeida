@@ -26,6 +26,4 @@ I publish my open-source hobby work as [ShookEagle](https://github.com/ShookEagl
 
 ## Links
 
-[LinkedIn](https://www.linkedin.com/in/reece-dealmeida-5b3359325) · [Open source](https://github.com/ShookEagle)
-
-<!-- Add when the new site is live: · [Portfolio](https://reecedealmeida.com) -->
+[Portfolio](https://www.reecedealmeida.com) · [LinkedIn](https://www.linkedin.com/in/reece-dealmeida-5b3359325) · [Open source](https://github.com/ShookEagle)
