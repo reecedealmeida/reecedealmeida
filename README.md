@@ -1,70 +1,31 @@
-<div align="center">
+# Reece DeAlmeida
 
-# Hi, I'm Reece DeAlmeida
+I build embedded software that talks to real hardware, from rocket avionics to camera and sensor systems, along with the systems software and backend infrastructure behind live servers. I'm a Computer Engineering student at the University of Houston (expected graduation spring 2029), a member of the AIAA rocketry team there, and a member of IEEE.
 
-### Aerospace Engineering Student at Mississippi State University
+I publish my open-source hobby work as [ShookEagle](https://github.com/ShookEagle).
 
-![Aerospace Engineering](https://img.shields.io/badge/Aerospace_Engineering-17365D?style=for-the-badge)
-![Shackouls Honors College](https://img.shields.io/badge/Shackouls_Honors_College-5D1725?style=for-the-badge)
-![Seeking Internships](https://img.shields.io/badge/Seeking_Aerospace_Internships-1F6FEB?style=for-the-badge)
+## Featured Projects
 
-</div>
+| Project | Description | Tech Stack |
+|---|---|---|
+| Raspberry Pi flight computer | Avionics for a three-person high school rocketry team. I wrote the flight software, bench-tested the sensors, and measured 100 Hz data acquisition. The airframe cracked in flight, but we recovered the flight data. | Python, Linux, systemd, I²C, UART |
+| Supersonic rocket | I managed a four-person high school team and led avionics and simulations. We predicted Mach 1.066 and 12,125 ft; live telemetry showed Mach 1.03 and about 12,500 ft, under our 13,000 ft ceiling. | OpenRocket, RAS Aero II, Ansys, telemetry |
+| Hyperspectral wildfire detection | Student team research at Mississippi State, fall 2026, flying a Resonon Pika hyperspectral imager on a drone to capture burning natural material. I assisted with the burn tests and helped run the imager. | Resonon Pika, drone imaging |
+| 1U CubeSat burn imager | Student team project at Mississippi State, fall 2026: a 1U CubeSat that images burns with Raspberry Pi cameras modified to see near infrared. I helped program and solder electronics for the satellite and its ground receiver. | Raspberry Pi, NIR cameras, SMD soldering |
+| Titan atmosphere chamber | Built by the wildfire team for handover to Meridian Community College: an instrumented 0.75 L aluminum chamber that simulates a water and methane environment for materials and sensor testing. | Fusion 360, AutoCAD, sensors |
+| Game server infrastructure | Volunteer work for EdgeGamers. I rebuilt the deployment stack for 30 game servers on my own, trained others to use it, and built an [update manager with rollback](https://github.com/edgegamers/source-egg/pull/4). | GitLab CI/CD, Docker, Linux, Go |
+| [s2script](https://github.com/s2script/s2script) | Contributor to a TypeScript plugin framework for game servers, including its [native message interface](https://github.com/s2script/s2script/pull/330). | TypeScript, Rust, C++ |
 
-## 🚀 About Me
+[99 merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AShookEagle) across 11 public repositories as of December 2026.
 
-I'm an Aerospace Engineering student interested in astronautics, spacecraft systems, avionics, embedded systems, and engineering test and integration.
+## Tech Stack & Environment
 
-My background includes high-powered student rocketry, a Python-based Raspberry Pi flight computer, embedded electronics, and production software infrastructure. I enjoy building systems that combine hardware and software, then testing and debugging them until they work reliably.
+**Languages:** C, Python, MicroPython, C++, Rust, Go, TypeScript, C#, PHP  
+**Systems/Tools:** KiCad, I²C, UART, systemd, Docker, Git, GitLab CI/CD, GitHub Actions, Cloudflare, Node.js, .NET 8, SQLite  
+**Environments:** Raspberry Pi, ESP32, Linux (Debian, Arch)
 
-## 🛰️ Areas of Interest
+## Links
 
-<div align="center">
+[LinkedIn](https://www.linkedin.com/in/reece-dealmeida-5b3359325) · [Open source](https://github.com/ShookEagle)
 
-![Astronautics](https://img.shields.io/badge/Astronautics-17365D?style=flat-square)
-![Spacecraft Systems](https://img.shields.io/badge/Spacecraft_Systems-17365D?style=flat-square)
-![Avionics](https://img.shields.io/badge/Avionics-1F6FEB?style=flat-square)
-![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-1F6FEB?style=flat-square)
-![Test and Integration](https://img.shields.io/badge/Test_%26_Integration-3A6EA5?style=flat-square)
-![High-Powered Rocketry](https://img.shields.io/badge/High--Powered_Rocketry-3A6EA5?style=flat-square)
-
-</div>
-
-## 🛠️ Tools & Technologies
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=for-the-badge&logo=micropython&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-
-![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-17365D?style=for-the-badge)
-![Data Acquisition](https://img.shields.io/badge/Data_Acquisition-3A6EA5?style=for-the-badge)
-
-</div>
-
-## 📍 Currently
-
-- Studying Aerospace Engineering at Mississippi State University
-- Documenting my rocketry, avionics, and embedded-systems work
-- Looking for opportunities to grow through aerospace engineering internships
-
-## 🤝 Connect
-
-<div align="center">
-
-<a href="https://reecedealmeida.com">
-  <img src="https://img.shields.io/badge/Portfolio-17365D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-</a>
-<a href="https://www.linkedin.com/in/reece-dealmeida-5b3359325">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="mailto:reece.dealmeida@yahoo.com">
-  <img src="https://img.shields.io/badge/Email-6001D2?style=for-the-badge&logo=yahoo&logoColor=white" alt="Email">
-</a>
-
-</div>
+<!-- Add when the new site is live: · [Portfolio](https://reecedealmeida.com) -->
